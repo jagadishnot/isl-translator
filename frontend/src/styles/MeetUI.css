@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  background-color: #202124;
+  font-family: "Segoe UI", sans-serif;
+  color: white;
+}
+
+.meet-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.meet-header {
+  padding: 15px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  border-bottom: 1px solid #333;
+}
+
+.video-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.video-box {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(0,0,0,0.6);
+}
+
+.subtitle {
+  position: absolute;
+  bottom: 80px;
+  background: rgba(0,0,0,0.7);
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 20px;
+}
+
+.controls {
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  border-top: 1px solid #333;
+}
+
+.control-btn {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #303134;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.control-btn.end {
+  background: #ea4335;
+}
